@@ -1,3 +1,0 @@
-- learn tmux properly
-- fix font in terminal
-- old laptop stuff now lives in pendrive-backup, stop looking for it here
